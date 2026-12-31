@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab pengolahan citra</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Lab Pengolahan Citra</h1>
+  <div class="inputs">
+    <div class="src" data-slot="A">
+      <canvas id="thumbA"></canvas>
+      <div><b>Citra A (utama)</b>
+        <select id="sampleA"></select>
+        <label class="btn">Unggah<input type="file" id="fileA" accept="image/*" hidden></label>
+      </div>
+    </div>
+    <div class="src" data-slot="B">
+      <canvas id="thumbB"></canvas>
+      <div><b>Citra B (kedua / referensi)</b>
+        <select id="sampleB"></select>
+        <label class="btn">Unggah<input type="file" id="fileB" accept="image/*" hidden></label>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <nav id="nav"></nav>
+  <main>
+    <h2 id="title"></h2>
+    <p id="desc"></p>
+    <pre id="formula"></pre>
+    <div id="params"></div>
+    <div id="outputs"></div>
+    <div id="extra"></div>
+  </main>
+</div>
+<script src="js/core.js"></script>
+<script src="js/compress.js"></script>
+<script src="js/samples.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
